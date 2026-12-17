@@ -374,3 +374,7 @@ Copyright © 2026 BlackBearReloaded. Maintained since October 2026 by darkxex. L
 
 This project was developed with AI assistance from OpenAI and/or Anthropic tools.
 <!-- bbr-footer:end -->
+
+## Sponsor
+
+If this project helps you, consider sponsoring: https://github.com/sponsors/MasterShivnath007
